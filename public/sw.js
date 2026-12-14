@@ -19,10 +19,10 @@ const RUNTIME_CACHE = `${SW_VERSION}-runtime`;
 
 const SHELL_ASSETS = [
   '/',
-  '/index.html',
   '/manifest.webmanifest',
   '/icons/icon-192x192.png',
   '/icons/icon-512x512.png',
+  '/icons/icon-512x512-maskable.png',
   '/icons/apple-touch-icon.png',
 ];
 

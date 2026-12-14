@@ -7,6 +7,7 @@ import MemoryOverlay from '@/components/UI/MemoryOverlay';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://flickertv-lemon.vercel.app'),
   title: 'Flicker.TV — The MovieDom',
   description:
     'Decentralized public domain cinema and open-source indie films. ' +
@@ -35,16 +36,16 @@ export const metadata: Metadata = {
   openGraph: {
     type:        'website',
     locale:      'en_US',
-    url:         'https://flicker.tv',
+    url:         'https://flickertv-lemon.vercel.app',
     siteName:    'Flicker.TV',
     title:       'Flicker.TV — The MovieDom',
     description: 'Discover 100 years of public domain cinema, free forever.',
     images: [
       {
-        url:    '/og-image.jpg',
-        width:  1200,
-        height: 630,
-        alt:    'Flicker.TV — The MovieDom',
+        url:    '/icons/icon-512x512.png',
+        width:  512,
+        height: 512,
+        alt:    'Flicker.TV filmstrip icon',
       },
     ],
   },
@@ -52,7 +53,7 @@ export const metadata: Metadata = {
     card:        'summary_large_image',
     title:       'Flicker.TV — The MovieDom',
     description: 'Discover 100 years of public domain cinema, free forever.',
-    images:      ['/og-image.jpg'],
+    images:      ['/icons/icon-512x512.png'],
     creator:     '@flickertv',
   },
   manifest: '/manifest.webmanifest',

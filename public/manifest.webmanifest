@@ -12,7 +12,6 @@
   "dir": "ltr",
   "scope": "/",
   "categories": ["entertainment", "video"],
-  "iarc_rating_id": "",
   "prefer_related_applications": false,
   "icons": [
     {
@@ -70,51 +69,26 @@
       "purpose": "maskable"
     }
   ],
-  "screenshots": [
-    {
-      "src": "/screenshots/feed-mobile.jpg",
-      "sizes": "390x844",
-      "type": "image/jpeg",
-      "form_factor": "narrow",
-      "label": "Flicker.TV Discovery Feed — Mobile"
-    },
-    {
-      "src": "/screenshots/feed-desktop.jpg",
-      "sizes": "1280x800",
-      "type": "image/jpeg",
-      "form_factor": "wide",
-      "label": "Flicker.TV Discovery Feed — Desktop"
-    }
-  ],
   "shortcuts": [
     {
       "name": "Discover Films",
       "short_name": "Discover",
       "description": "Jump into the discovery feed",
       "url": "/",
-      "icons": [{ "src": "/icons/shortcut-discover.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/icons/shortcut-discover.png", "sizes": "96x96", "type": "image/png" }]
     },
     {
       "name": "My Watchlist",
       "short_name": "Watchlist",
       "description": "View your saved films",
-      "url": "/watchlist",
-      "icons": [{ "src": "/icons/shortcut-watchlist.png", "sizes": "96x96" }]
+      "url": "/watchlist/",
+      "icons": [{ "src": "/icons/shortcut-watchlist.png", "sizes": "96x96", "type": "image/png" }]
     }
   ],
-  "share_target": {
-    "action": "/share",
-    "method": "GET",
-    "params": {
-      "title": "title",
-      "text": "text",
-      "url": "url"
-    }
-  },
   "protocol_handlers": [
     {
       "protocol": "web+flickertv",
-      "url": "/watch?id=%s"
+      "url": "/watch/%s"
     }
   ]
 }
